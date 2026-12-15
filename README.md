@@ -86,12 +86,12 @@ Debajo de los planes, la página incluye el **manual de incorporación** ("Cómo
 | `verticales/salud.html` | Salud | Vanesa Scholl |
 | `verticales/marketing.html` | Marketing y Comercialización | Rodrigo Bustos · Fernando Acuña |
 | `verticales/ciencias-economicas.html` | Ciencias Económicas | Matias Bacci · Pablo Fernández Sierra |
-| `verticales/arquitectura.html` | Arquitectura | A definir |
+| `verticales/arquitectura.html` | Arquitectura | Virginia Frezza · Jhoana Sonzogni |
 | `verticales/derecho.html` | Derecho | Vanesa Ruiz |
 | `verticales/seguridad-higiene.html` | Seguridad (HSE) | Cristian Sanz · Ezequiel Weidermann |
 | `verticales/rrii.html` | Relaciones Institucionales | Sol Buschiazzo · Ileana Temi |
 | `verticales/coaching.html` | Coaching | Vanesa Funes |
-| `verticales/real-estate.html` | Real Estate | Leandro Sfeir |
+| `verticales/real-estate.html` | Real Estate | Matias Oseroff |
 
 ---
 
