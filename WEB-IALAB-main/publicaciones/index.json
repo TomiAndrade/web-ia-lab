@@ -38,8 +38,7 @@
     "fecha": "2026-06-24",
     "resumen": "Los equipos de RRHH en Neuquén usan IA de forma fragmentada y solo para tareas operativas, desaprovechando su rol estratégico. El white paper identifica 5 dolores validados — procesos sin automatizar, fuga de conocimiento, adopción fragmentada, selección sin trazabilidad y ausencia de gobernanza — y propone una ruta para reposicionar al área como articulador de la adopción responsable de IA.",
     "url": "publicaciones/rrhh/rrhh-frente-a-la-ia-del-motor-administrativo-al-arquitecto-de-la-adopcion-responsable.html"
-  }
-  ,
+  },
   {
     "titulo": "Cómo Escribir Prompts que Funcionan: 7 Claves para Hablar con la IA",
     "autor": "ENE IA LAB",
@@ -47,5 +46,29 @@
     "fecha": "2026-06-29",
     "resumen": "Esta guía práctica explica qué es un prompt y por qué su calidad determina la utilidad de las respuestas de IA. Presenta 7 técnicas concretas —asignar un rol, ser específico, dividir tareas, pedir razonamiento paso a paso, definir el formato, proporcionar ejemplos y usar advertencias— pensadas para usuarios sin conocimientos técnicos. Con ejemplos de antes/después, permite empezar a obtener mejores resultados de cualquier asistente de IA en una lectura de 10 minutos.",
     "url": "publicaciones/intro-ia/como-escribir-prompts-que-funcionan-7-claves.html"
+  },
+  {
+    "titulo": "IA Aplicada en HSE: Del Registro al Aprendizaje Sistémico",
+    "autor": "ENE IA LAB",
+    "vertical": "seguridad-higiene",
+    "fecha": "2026-10-01",
+    "resumen": "En Vaca Muerta los sistemas de seguridad siguen siendo mayoritariamente reactivos y dependientes de papel. La segunda edición del White Paper HSE confirma con evidencia experimental los cinco dolores validados en la primera y muestra que la IA puede reducir la fricción de registro sin reemplazar el criterio humano.",
+    "url": "publicaciones/seguridad-higiene/ia-aplicada-en-hse-del-registro-al-aprendizaje-sistemico.html"
+  },
+  {
+    "titulo": "IA Aplicada en Relaciones Institucionales e Internacionales: oportunidades, vínculos y ecosistema",
+    "autor": "ENE IA LAB",
+    "vertical": "rrii",
+    "fecha": "2026-10-01",
+    "resumen": "En Neuquén las oportunidades existen, pero no llegan a quien las necesita. El White Paper del vertical identifica tres dolores validados: financiamiento disperso, vínculos que se pierden después de cada encuentro y falta de una vista clara del ecosistema de Vaca Muerta. Propone soluciones de IA accesibles hoy: monitoreo de convocatorias, sugerencia de coincidencias entre perfiles y un mapa de actores.",
+    "url": "publicaciones/rrii/ia-aplicada-en-relaciones-institucionales-e-internacionales-oportunidades-vinculos-y-ecosistema.html"
+  },
+  {
+    "titulo": "IA Aplicada en Recursos Humanos: del diagnóstico a la construcción",
+    "autor": "ENE IA LAB",
+    "vertical": "rrhh",
+    "fecha": "2026-10-01",
+    "resumen": "Publicación complementaria del White Paper de RRHH de junio de 2026. Registra lo que la vertical trabajó entre julio y septiembre: una nueva cohorte de integrantes, dos casos de uso en reclutamiento y selección construidos por integrantes, un catálogo de procesos y una encuesta interna. No modifica el mapa de dolores publicado.",
+    "url": "publicaciones/rrhh/ia-aplicada-en-recursos-humanos-del-diagnostico-a-la-construccion.html"
   }
 ]
