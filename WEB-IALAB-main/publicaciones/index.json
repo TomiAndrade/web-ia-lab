@@ -70,5 +70,37 @@
     "fecha": "2026-10-01",
     "resumen": "Publicación complementaria del White Paper de RRHH de junio de 2026. Registra lo que la vertical trabajó entre julio y septiembre: una nueva cohorte de integrantes, dos casos de uso en reclutamiento y selección construidos por integrantes, un catálogo de procesos y una encuesta interna. No modifica el mapa de dolores publicado.",
     "url": "publicaciones/rrhh/ia-aplicada-en-recursos-humanos-del-diagnostico-a-la-construccion.html"
+  },
+  {
+    "titulo": "IA Aplicada en Ciencias Económicas: tres herramientas en construcción",
+    "autor": "ENE IA LAB",
+    "vertical": "ciencias-economicas",
+    "fecha": "2026-10-01",
+    "resumen": "El vértice pasó del diagnóstico a construir tres herramientas para la PyME proveedora de la Cuenca Neuquina: un diagnóstico multi-agente de diez dolores, un extractor de información fiscal por web service oficial y una plataforma que reconstruye la rentabilidad desde los comprobantes. Incluye lo que priorizó el encuentro de septiembre y los próximos pasos. Los dolores siguen como propuestos.",
+    "url": "publicaciones/ciencias-economicas/ia-aplicada-en-ciencias-economicas-tres-herramientas-en-construccion.html"
+  },
+  {
+    "titulo": "IA Aplicada en Coaching: entrenar habilidades humanas con criterio profesional",
+    "autor": "ENE IA LAB",
+    "vertical": "coaching",
+    "fecha": "2026-10-01",
+    "resumen": "Documento de trabajo de la vertical Coaching: cuatro ejes identificados a partir de la experiencia de sus integrantes, una demo funcional para preparar y practicar conversaciones difíciles y una guía metodológica en elaboración colectiva. Explica qué hay hoy, qué falta y cómo se piensa evaluar la primera prueba, con el profesional siempre a cargo del acompañamiento.",
+    "url": "publicaciones/coaching/ia-aplicada-en-coaching-entrenar-habilidades-humanas-con-criterio-profesional.html"
+  },
+  {
+    "titulo": "Neuquén crece más rápido que su capacidad de planificar",
+    "autor": "ENE IA LAB",
+    "vertical": "arquitectura",
+    "fecha": "2026-09-01",
+    "resumen": "Publicación trimestral del Vertical Arquitectura: primera etapa exploratoria con 16 dolores urbanos y arquitectónicos identificados, casos por localidad de la provincia y tres agrupaciones de hipótesis (información antes de construir, agua y límite de crecimiento, infraestructura frente al crecimiento). La hipótesis del título se presenta como pregunta a investigar, no como conclusión.",
+    "url": "publicaciones/arquitectura/neuquen-crece-mas-rapido-que-su-capacidad-de-planificar.html"
+  },
+  {
+    "titulo": "Marketing en la era de la IA: descubrir, probar, gobernar y nombrar",
+    "autor": "ENE IA LAB",
+    "vertical": "marketing",
+    "fecha": "2026-10-01",
+    "resumen": "Síntesis del recorrido de la vertical Marketing y Comercialización en cuatro hitos: el descubrimiento de herramientas, dos casos reales de julio, la gobernanza de IA con el Framework ENE-GIA en agosto y, en septiembre, cómo aparecer en las respuestas de una IA y un glosario común de 80 términos.",
+    "url": "publicaciones/marketing/marketing-en-la-era-de-la-ia-descubrir-probar-gobernar-y-nombrar.html"
   }
 ]
