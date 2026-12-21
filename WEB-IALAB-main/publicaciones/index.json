@@ -38,8 +38,7 @@
     "fecha": "2026-06-24",
     "resumen": "Los equipos de RRHH en Neuquén usan IA de forma fragmentada y solo para tareas operativas, desaprovechando su rol estratégico. El white paper identifica 5 dolores validados — procesos sin automatizar, fuga de conocimiento, adopción fragmentada, selección sin trazabilidad y ausencia de gobernanza — y propone una ruta para reposicionar al área como articulador de la adopción responsable de IA.",
     "url": "publicaciones/rrhh/rrhh-frente-a-la-ia-del-motor-administrativo-al-arquitecto-de-la-adopcion-responsable.html"
-  }
-  ,
+  },
   {
     "titulo": "Cómo Escribir Prompts que Funcionan: 7 Claves para Hablar con la IA",
     "autor": "ENE IA LAB",
@@ -47,5 +46,61 @@
     "fecha": "2026-06-29",
     "resumen": "Esta guía práctica explica qué es un prompt y por qué su calidad determina la utilidad de las respuestas de IA. Presenta 7 técnicas concretas —asignar un rol, ser específico, dividir tareas, pedir razonamiento paso a paso, definir el formato, proporcionar ejemplos y usar advertencias— pensadas para usuarios sin conocimientos técnicos. Con ejemplos de antes/después, permite empezar a obtener mejores resultados de cualquier asistente de IA en una lectura de 10 minutos.",
     "url": "publicaciones/intro-ia/como-escribir-prompts-que-funcionan-7-claves.html"
+  },
+  {
+    "titulo": "IA Aplicada en HSE: Del Registro al Aprendizaje Sistémico",
+    "autor": "ENE IA LAB",
+    "vertical": "seguridad-higiene",
+    "fecha": "2026-10-01",
+    "resumen": "En Vaca Muerta los sistemas de seguridad siguen siendo mayoritariamente reactivos y dependientes de papel. La segunda edición del White Paper HSE confirma con evidencia experimental los cinco dolores validados en la primera y muestra que la IA puede reducir la fricción de registro sin reemplazar el criterio humano.",
+    "url": "publicaciones/seguridad-higiene/ia-aplicada-en-hse-del-registro-al-aprendizaje-sistemico.html"
+  },
+  {
+    "titulo": "IA Aplicada en Relaciones Institucionales e Internacionales: oportunidades, vínculos y ecosistema",
+    "autor": "ENE IA LAB",
+    "vertical": "rrii",
+    "fecha": "2026-10-01",
+    "resumen": "En Neuquén las oportunidades existen, pero no llegan a quien las necesita. El White Paper del vertical identifica tres dolores validados: financiamiento disperso, vínculos que se pierden después de cada encuentro y falta de una vista clara del ecosistema de Vaca Muerta. Propone soluciones de IA accesibles hoy: monitoreo de convocatorias, sugerencia de coincidencias entre perfiles y un mapa de actores.",
+    "url": "publicaciones/rrii/ia-aplicada-en-relaciones-institucionales-e-internacionales-oportunidades-vinculos-y-ecosistema.html"
+  },
+  {
+    "titulo": "IA Aplicada en Recursos Humanos: del diagnóstico a la construcción",
+    "autor": "ENE IA LAB",
+    "vertical": "rrhh",
+    "fecha": "2026-10-01",
+    "resumen": "Publicación complementaria del White Paper de RRHH de junio de 2026. Registra lo que la vertical trabajó entre julio y septiembre: una nueva cohorte de integrantes, dos casos de uso en reclutamiento y selección construidos por integrantes, un catálogo de procesos y una encuesta interna. No modifica el mapa de dolores publicado.",
+    "url": "publicaciones/rrhh/ia-aplicada-en-recursos-humanos-del-diagnostico-a-la-construccion.html"
+  },
+  {
+    "titulo": "IA Aplicada en Ciencias Económicas: tres herramientas en construcción",
+    "autor": "ENE IA LAB",
+    "vertical": "ciencias-economicas",
+    "fecha": "2026-10-01",
+    "resumen": "El vértice pasó del diagnóstico a construir tres herramientas para la PyME proveedora de la Cuenca Neuquina: un diagnóstico multi-agente de diez dolores, un extractor de información fiscal por web service oficial y una plataforma que reconstruye la rentabilidad desde los comprobantes. Incluye lo que priorizó el encuentro de septiembre y los próximos pasos. Los dolores siguen como propuestos.",
+    "url": "publicaciones/ciencias-economicas/ia-aplicada-en-ciencias-economicas-tres-herramientas-en-construccion.html"
+  },
+  {
+    "titulo": "IA Aplicada en Coaching: entrenar habilidades humanas con criterio profesional",
+    "autor": "ENE IA LAB",
+    "vertical": "coaching",
+    "fecha": "2026-10-01",
+    "resumen": "Documento de trabajo de la vertical Coaching: cuatro ejes identificados a partir de la experiencia de sus integrantes, una demo funcional para preparar y practicar conversaciones difíciles y una guía metodológica en elaboración colectiva. Explica qué hay hoy, qué falta y cómo se piensa evaluar la primera prueba, con el profesional siempre a cargo del acompañamiento.",
+    "url": "publicaciones/coaching/ia-aplicada-en-coaching-entrenar-habilidades-humanas-con-criterio-profesional.html"
+  },
+  {
+    "titulo": "Neuquén crece más rápido que su capacidad de planificar",
+    "autor": "ENE IA LAB",
+    "vertical": "arquitectura",
+    "fecha": "2026-09-01",
+    "resumen": "Publicación trimestral del Vertical Arquitectura: primera etapa exploratoria con 16 dolores urbanos y arquitectónicos identificados, casos por localidad de la provincia y tres agrupaciones de hipótesis (información antes de construir, agua y límite de crecimiento, infraestructura frente al crecimiento). La hipótesis del título se presenta como pregunta a investigar, no como conclusión.",
+    "url": "publicaciones/arquitectura/neuquen-crece-mas-rapido-que-su-capacidad-de-planificar.html"
+  },
+  {
+    "titulo": "Marketing en la era de la IA: descubrir, probar, gobernar y nombrar",
+    "autor": "ENE IA LAB",
+    "vertical": "marketing",
+    "fecha": "2026-10-01",
+    "resumen": "Síntesis del recorrido de la vertical Marketing y Comercialización en cuatro hitos: el descubrimiento de herramientas, dos casos reales de julio, la gobernanza de IA con el Framework ENE-GIA en agosto y, en septiembre, cómo aparecer en las respuestas de una IA y un glosario común de 80 términos.",
+    "url": "publicaciones/marketing/marketing-en-la-era-de-la-ia-descubrir-probar-gobernar-y-nombrar.html"
   }
 ]
